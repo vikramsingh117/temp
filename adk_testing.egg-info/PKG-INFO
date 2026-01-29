@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: adk-testing
+Version: 0.1.0
+Summary: Multi-agent routing system using Google ADK
+Author: Vikram
+Requires-Python: >=3.9
+Requires-Dist: google-adk
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0; extra == "dev"
+Requires-Dist: black>=23.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+Dynamic: author
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
